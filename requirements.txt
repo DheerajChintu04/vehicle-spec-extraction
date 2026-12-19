@@ -1,0 +1,22 @@
+# --- Session 2: PDF text extraction ---
+pymupdf>=1.24
+
+# --- Session 4: embeddings + vector store + keyword search ---
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+
+# --- Session 5: LLM + structured output ---
+openai>=1.40   # OpenAI-compatible client; talks to Groq (or any provider) via base_url
+pydantic>=2.7
+
+# --- Utilities ---
+python-dotenv>=1.0
+pandas>=2.2
+tqdm>=4.66
+
+# --- Session 7: UI ---
+streamlit>=1.68    # app.py uses width="stretch" (tested on 1.68)
+
+# --- Testing ---
+pytest>=8.0

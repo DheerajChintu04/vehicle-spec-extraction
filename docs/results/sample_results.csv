@@ -1,0 +1,17 @@
+﻿query,component,spec_type,value,unit,alt_value,alt_unit,source_page,section,section_title,chunk_id
+Torque for brake caliper bolts,Brake caliper support bracket bolts,Torque,150,Nm,111,lb-ft,652,206-04,Rear Disc Brake,SE264001-r05
+Torque for brake caliper bolts,Brake caliper anchor plate bolts,Torque,250,Nm,184,lb-ft,636,206-03,Front Disc Brake,SE263001-r01
+Torque for brake caliper bolts,Brake caliper guide pin bolts,Torque,33,Nm,24,lb-ft,652,206-04,Rear Disc Brake,SE264001-r04
+Torque for brake caliper bolts,Brake caliper guide pin bolts,Torque,37,Nm,27,lb-ft,636,206-03,Front Disc Brake,SE263001-r03
+Torque for brake caliper bolts,Brake caliper flow bolt,Torque,35,Nm,26,lb-ft,652,206-04,Rear Disc Brake,SE264001-r03
+How tight are the lower shock absorber nuts on the RWD front suspension,Shock absorber lower nuts,Torque,90,Nm,66,lb-ft,24,204-01A,Front Suspension — Rear Wheel Drive (RWD),SE241A01-r05
+What is the rear axle lubricant capacity for the 8.8-inch axle,Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant XY-75W140-QL (US); CXY-75W140-1L (Canada),Fluid Capacity,2.84,L,6.0,pt,258,205-02A,Rear Drive Axle/Differential — Ford 8.8-Inch Ring Gear,SE252A01-t01
+Which brake fluid should I use and how much,Motorcraft® High Performance DOT 3 Motor Vehicle Brake Fluid (US) / Motorcraft® Brake Fluid - Heavy Duty DOT 3 (Canada) PM-1-C (US); CPM-1-C (Canada),Fluid Type,WSS-M6C62-A or WSS-M6C65-A1,,,,696,206-06,Hydraulic Brake Actuation,SE266001-t01
+Which brake fluid should I use and how much,Motorcraft® High Performance DOT 3 Motor Vehicle Brake Fluid (US) / Motorcraft® Brake Fluid - Heavy Duty DOT 3 (Canada) PM-1-C (US); CPM-1-C (Canada),Fluid Capacity,740,ml,1.56,pt,696,206-06,Hydraulic Brake Actuation,SE266001-t01
+Front brake disc minimum thickness,Front brake disc minimum thickness,Dimension,32,mm,1.259,in,636,206-03,Front Disc Brake,SE263001-t02
+Front brake disc minimum thickness,Front brake disc minimum thickness,Dimension,32,mm,1.259,in,599,206-00,Brake System — General Information,SE260001-t02
+Torque for the lower ball joint nut,Lower ball joint nut,Torque,175,Nm,129,lb-ft,24,204-01A,Front Suspension — Rear Wheel Drive (RWD),SE241A01-r04
+Torque for the lower ball joint nut,Lower ball joint nut,Torque,175,Nm,129,lb-ft,59,204-01B,Front Suspension — Four Wheel Drive (4WD),SE241B01-r06
+Wheel bearing and wheel hub bolt torque,Wheel bearing and wheel hub bolts,Torque,175,Nm,129,lb-ft,24,204-01A,Front Suspension — Rear Wheel Drive (RWD),SE241A01-r13
+Wheel bearing and wheel hub bolt torque,Wheel bearing and wheel hub bolts,Torque,175,Nm,129,lb-ft,59,204-01B,Front Suspension — Four Wheel Drive (4WD),SE241B01-r18
+Wheel bearing and wheel hub bolt torque,Wheel hub nut,Torque,40,Nm,30,lb-ft,578,205-04,Front Drive Halfshafts,SE254001-r05

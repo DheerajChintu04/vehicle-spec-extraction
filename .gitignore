@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Large / generated data (rebuild with the pipeline scripts)
+data/raw/*.pdf
+data/processed/
+data/index/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Source documents (not ours to publish) - the manual goes in data/raw/ locally
+/*.pdf
+
+# LLM response cache and run outputs (sample results are copied to docs/results/)
+data/llm_cache/
+outputs/

@@ -1,0 +1,8 @@
+{"query": "what is Motorcraft XG-3-A", "must_contain": ["XG-3-A", "Caliper Grease"]}
+{"query": "fill capacity with XY-75W140-QL", "must_contain": ["XY-75W140-QL", "2.84L"]}
+{"query": "which brake fluid meets WSS-M6C62-A", "must_contain": ["WSS-M6C62-A", "DOT 3"]}
+{"query": "what is TA-25", "must_contain": ["TA-25", "Threadlock"]}
+{"query": "torque for the Tool 205-135 nut", "must_contain": ["Tool 205-135 nut", "7 Nm"]}
+{"query": "where is special tool 204-592 used", "must_contain": ["204-592", "Separator"]}
+{"query": "PM-1-C brake fluid", "must_contain": ["PM-1-C", "DOT 3"]}
+{"query": "ZC-31-A", "must_contain": ["ZC-31-A", "Surface Prep"]}

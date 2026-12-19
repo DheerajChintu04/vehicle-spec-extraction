@@ -1,0 +1,241 @@
+[
+  {
+    "query": "Torque for brake caliper bolts",
+    "specs": [
+      {
+        "component": "Brake caliper support bracket bolts",
+        "spec_type": "Torque",
+        "value": "150",
+        "unit": "Nm",
+        "alt_value": "111",
+        "alt_unit": "lb-ft",
+        "chunk_id": "SE264001-r05",
+        "source_page": 652,
+        "section": "206-04",
+        "section_title": "Rear Disc Brake"
+      },
+      {
+        "component": "Brake caliper anchor plate bolts",
+        "spec_type": "Torque",
+        "value": "250",
+        "unit": "Nm",
+        "alt_value": "184",
+        "alt_unit": "lb-ft",
+        "chunk_id": "SE263001-r01",
+        "source_page": 636,
+        "section": "206-03",
+        "section_title": "Front Disc Brake"
+      },
+      {
+        "component": "Brake caliper guide pin bolts",
+        "spec_type": "Torque",
+        "value": "33",
+        "unit": "Nm",
+        "alt_value": "24",
+        "alt_unit": "lb-ft",
+        "chunk_id": "SE264001-r04",
+        "source_page": 652,
+        "section": "206-04",
+        "section_title": "Rear Disc Brake"
+      },
+      {
+        "component": "Brake caliper guide pin bolts",
+        "spec_type": "Torque",
+        "value": "37",
+        "unit": "Nm",
+        "alt_value": "27",
+        "alt_unit": "lb-ft",
+        "chunk_id": "SE263001-r03",
+        "source_page": 636,
+        "section": "206-03",
+        "section_title": "Front Disc Brake"
+      },
+      {
+        "component": "Brake caliper flow bolt",
+        "spec_type": "Torque",
+        "value": "35",
+        "unit": "Nm",
+        "alt_value": "26",
+        "alt_unit": "lb-ft",
+        "chunk_id": "SE264001-r03",
+        "source_page": 652,
+        "section": "206-04",
+        "section_title": "Rear Disc Brake"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "query": "How tight are the lower shock absorber nuts on the RWD front suspension",
+    "specs": [
+      {
+        "component": "Shock absorber lower nuts",
+        "spec_type": "Torque",
+        "value": "90",
+        "unit": "Nm",
+        "alt_value": "66",
+        "alt_unit": "lb-ft",
+        "chunk_id": "SE241A01-r05",
+        "source_page": 24,
+        "section": "204-01A",
+        "section_title": "Front Suspension — Rear Wheel Drive (RWD)"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "query": "What is the rear axle lubricant capacity for the 8.8-inch axle",
+    "specs": [
+      {
+        "component": "Motorcraft® SAE 75W-140 Synthetic Rear Axle Lubricant XY-75W140-QL (US); CXY-75W140-1L (Canada)",
+        "spec_type": "Fluid Capacity",
+        "value": "2.84",
+        "unit": "L",
+        "alt_value": "6.0",
+        "alt_unit": "pt",
+        "chunk_id": "SE252A01-t01",
+        "source_page": 258,
+        "section": "205-02A",
+        "section_title": "Rear Drive Axle/Differential — Ford 8.8-Inch Ring Gear"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "query": "Which brake fluid should I use and how much",
+    "specs": [
+      {
+        "component": "Motorcraft® High Performance DOT 3 Motor Vehicle Brake Fluid (US) / Motorcraft® Brake Fluid - Heavy Duty DOT 3 (Canada) PM-1-C (US); CPM-1-C (Canada)",
+        "spec_type": "Fluid Type",
+        "value": "WSS-M6C62-A or WSS-M6C65-A1",
+        "unit": "",
+        "alt_value": null,
+        "alt_unit": null,
+        "chunk_id": "SE266001-t01",
+        "source_page": 696,
+        "section": "206-06",
+        "section_title": "Hydraulic Brake Actuation"
+      },
+      {
+        "component": "Motorcraft® High Performance DOT 3 Motor Vehicle Brake Fluid (US) / Motorcraft® Brake Fluid - Heavy Duty DOT 3 (Canada) PM-1-C (US); CPM-1-C (Canada)",
+        "spec_type": "Fluid Capacity",
+        "value": "740",
+        "unit": "ml",
+        "alt_value": "1.56",
+        "alt_unit": "pt",
+        "chunk_id": "SE266001-t01",
+        "source_page": 696,
+        "section": "206-06",
+        "section_title": "Hydraulic Brake Actuation"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "query": "Front brake disc minimum thickness",
+    "specs": [
+      {
+        "component": "Front brake disc minimum thickness",
+        "spec_type": "Dimension",
+        "value": "32",
+        "unit": "mm",
+        "alt_value": "1.259",
+        "alt_unit": "in",
+        "chunk_id": "SE263001-t02",
+        "source_page": 636,
+        "section": "206-03",
+        "section_title": "Front Disc Brake"
+      },
+      {
+        "component": "Front brake disc minimum thickness",
+        "spec_type": "Dimension",
+        "value": "32",
+        "unit": "mm",
+        "alt_value": "1.259",
+        "alt_unit": "in",
+        "chunk_id": "SE260001-t02",
+        "source_page": 599,
+        "section": "206-00",
+        "section_title": "Brake System — General Information"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "query": "Torque for the lower ball joint nut",
+    "specs": [
+      {
+        "component": "Lower ball joint nut",
+        "spec_type": "Torque",
+        "value": "175",
+        "unit": "Nm",
+        "alt_value": "129",
+        "alt_unit": "lb-ft",
+        "chunk_id": "SE241A01-r04",
+        "source_page": 24,
+        "section": "204-01A",
+        "section_title": "Front Suspension — Rear Wheel Drive (RWD)"
+      },
+      {
+        "component": "Lower ball joint nut",
+        "spec_type": "Torque",
+        "value": "175",
+        "unit": "Nm",
+        "alt_value": "129",
+        "alt_unit": "lb-ft",
+        "chunk_id": "SE241B01-r06",
+        "source_page": 59,
+        "section": "204-01B",
+        "section_title": "Front Suspension — Four Wheel Drive (4WD)"
+      }
+    ],
+    "rejected": []
+  },
+  {
+    "query": "What is Motorcraft XG-3-A",
+    "specs": [],
+    "rejected": []
+  },
+  {
+    "query": "Wheel bearing and wheel hub bolt torque",
+    "specs": [
+      {
+        "component": "Wheel bearing and wheel hub bolts",
+        "spec_type": "Torque",
+        "value": "175",
+        "unit": "Nm",
+        "alt_value": "129",
+        "alt_unit": "lb-ft",
+        "chunk_id": "SE241A01-r13",
+        "source_page": 24,
+        "section": "204-01A",
+        "section_title": "Front Suspension — Rear Wheel Drive (RWD)"
+      },
+      {
+        "component": "Wheel bearing and wheel hub bolts",
+        "spec_type": "Torque",
+        "value": "175",
+        "unit": "Nm",
+        "alt_value": "129",
+        "alt_unit": "lb-ft",
+        "chunk_id": "SE241B01-r18",
+        "source_page": 59,
+        "section": "204-01B",
+        "section_title": "Front Suspension — Four Wheel Drive (4WD)"
+      },
+      {
+        "component": "Wheel hub nut",
+        "spec_type": "Torque",
+        "value": "40",
+        "unit": "Nm",
+        "alt_value": "30",
+        "alt_unit": "lb-ft",
+        "chunk_id": "SE254001-r05",
+        "source_page": 578,
+        "section": "205-04",
+        "section_title": "Front Drive Halfshafts"
+      }
+    ],
+    "rejected": []
+  }
+]

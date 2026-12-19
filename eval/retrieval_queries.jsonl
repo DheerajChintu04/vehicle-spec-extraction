@@ -1,0 +1,20 @@
+{"query": "how tight do the lower shock nuts go on the 2WD front suspension", "must_contain": ["Shock absorber lower nuts", "90 Nm"]}
+{"query": "torque spec for the lower ball joint nut", "must_contain": ["Lower ball joint nut", "175 Nm"]}
+{"query": "tie rod end nut tightening torque", "must_contain": ["Tie-rod end nut", "115 Nm"]}
+{"query": "what torque for the rear diff cover bolts", "must_contain": ["Differential housing cover bolts", "45 Nm"]}
+{"query": "brake caliper bleeder screw torque", "must_contain": ["Brake caliper bleed screw", "10 Nm"]}
+{"query": "how tight should the bolts holding the brake pedal bracket be", "must_contain": ["Brake pedal bracket bolts", "25 Nm"]}
+{"query": "rear brake caliper guide pin bolt torque", "must_contain": ["Brake caliper guide pin bolts", "33 Nm"]}
+{"query": "ABS rear wheel speed sensor bolt torque", "must_contain": ["Rear wheel speed sensor bolt", "15 Nm"]}
+{"query": "front wheel hub bearing bolts torque", "must_contain": ["Wheel bearing and wheel hub bolts", "175 Nm"]}
+{"query": "brake light switch screw tightening", "must_contain": ["Brake pedal control switch screw", "3 Nm"]}
+{"query": "axle vent torque", "must_contain": ["Axle vent", "18 Nm"]}
+{"query": "how much gear oil does the 8.8 inch rear axle take", "must_contain": ["2.84L"]}
+{"query": "brake fluid type and capacity", "must_contain": ["DOT 3", "1,420 ml"]}
+{"query": "which grease goes on the brake caliper pins", "must_contain": ["XG-3-A"]}
+{"query": "minimum thickness of the front brake rotor", "must_contain": ["minimum thickness", "32 mm"]}
+{"query": "parking brake shoe clearance", "must_contain": ["0.59 mm"]}
+{"query": "left halfshaft assembled length", "must_contain": ["Left halfshaft assembled length", "406.45 mm"]}
+{"query": "front axle ring gear backlash specification", "must_contain": ["Ring gear backlash", "0.204-0.305 mm"]}
+{"query": "drive pinion flange runout limit", "must_contain": ["Drive pinion flange runout", "0.25 mm"]}
+{"query": "lower arm installation ball joint nut tighten", "must_contain": ["Lower Arm", "Tighten to 175 Nm"]}
